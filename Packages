@@ -3,32 +3,40 @@ Version: 0.3.3
 Date: 2026-12-12
 Name: Digamma
 Description: Handheld and console cartridges on the iFruit phone. Requires FruitBasket 0.2.4 or later.
-Changes: Optional live audio source for FruityMusic
+Changes: Digamma runs Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, and Genesis cartridges on the GTA VI phone. This release uses the live picture and DualSense APIs in official FruitBasket 0.2.4.
+ - Download install-digamma.elf and run it with your PS5 ELF loader for an offline install.
+ - For optional game audio, use Output · FruityMusic with FruityMusic 0.2.3. The audio setup and controller output instructions include the loopback source template.
 Icon: apps/digamma/icon_8b8115c1f683.bc7
 IconSHA256: 8b8115c1f683d460d058b017bd7b6669bd743eeb0f69a8ae2fcacdbc58d1a744
 Filename: apps/digamma/digamma_0.3.3_e7a61242.elf
 Size: 6474808
 SHA256: e7a6124284ce81e31e9db6c5834c940c8b705929e583809aba89d01afb465d4d
 Author: Bentley734
+Depiction: Digamma runs Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, and Genesis cartridges on the GTA VI phone. It uses the live picture and DualSense APIs in official FruitBasket 0.2.4.
+Readme: apps/digamma/README_fb2c9a31.md
 
 Package: fruitbasket
-Version: 0.2.6
+Version: 0.2.7
 Date: 2026-12-12
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
+Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
+ .
+ Install, update and remove apps and payloads from the phone. Needs a jailbroken PS5.
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.6_2f382ecc.elf
-Size: 890672
-SHA256: 2f382ecc83ce0e23f14e74309fe5f16ebcc176d7b1665a6db2b199655ab33514
+Filename: apps/fruitbasket/fruitbasket_0.2.7_e3780be4.elf
+Size: 940520
+SHA256: e3780be477472cc9eda9fd28fefae73a403df2bf77484373d26c844ffd4e69b3
+Readme: apps/fruitbasket/README_b1a7cce6.md
 
 Package: fruityfish
 Version: 0.2.3
 Date: 2026-12-12
 Name: FruityMusic
 Description: Your music on the radio: Jellyfin, Plex, files on the console or a USB drive
-Changes: Works with FruitBasket 0.2.3 (needs it for the station icons)
+Changes: - Works with FruitBasket 0.2.3, which fixes saves failing to load. Update FruitBasket too: the station icons need it
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
@@ -36,13 +44,23 @@ Filename: apps/fruityfish/fruityfish_0.2.3_6f993d33.elf
 Size: 1233056
 SHA256: 6f993d33982f6fe201185991d71a71d901bebb0060a2859e2394628b7ef16f09
 Author: Nicks_Works
+Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
+ .
+ - Control the radio from the in-game phone (along with a home screen widget!)
+ - Plays the radio on your TV, the DualSense speaker, or both!
+ - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
+ - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
+ - Controller delay for Bluetooth compensation etc.
+ - Separate volume control & output settings for on foot and in vehicles
+ - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
+Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
 Version: 0.2.3
 Date: 2026-12-12
 Name: FruityMusic radio
 Description: Plays your Jellyfin, Plex or local music on the GTA VI radio
-Changes: Game sounds no longer muffled on foot. DualSense fixes (TV bleed, crackle, drift, the pop getting in / out). Keeps playing after an update
+Changes: - Works with FruitBasket 0.2.3, which fixes saves failing to load. Update FruitBasket too: the station icons need it
 Kind: payload
 Start: game
 Stop: clean
@@ -53,19 +71,31 @@ Filename: apps/fruityfish_radio/fruityfish_radio_0.2.3_bcdf4157.elf
 Size: 963224
 SHA256: bcdf4157f48e7d28bf3204341b3d3b7a0af3411db442d2cf74c2385689510f05
 Author: Nicks_Works
+Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
+ .
+ - Control the radio from the in-game phone (along with a home screen widget!)
+ - Plays the radio on your TV, the DualSense speaker, or both!
+ - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
+ - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
+ - Controller delay for Bluetooth compensation etc.
+ - Separate volume control & output settings for on foot and in vehicles
+ - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
+Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
 Version: 0.1.1
 Date: 2026-12-12
 Name: Gully Bird
 Description: Fly a gull through the gaps between beach towers. One button.
-Changes: Its own icon on the phone home screen (needs FruitBasket 0.2.5)
+Changes: - Gully Bird has its own icon on the phone home screen now (needs FruitBasket 0.2.5)
 Author: Nicks_Works
 Icon: apps/gullybird/icon_eb95016cd69a.bc7
 IconSHA256: eb95016cd69aaed431f2772ef036a89fe3022c504531e3d7a940b11c0fe24b41
 Filename: apps/gullybird/gullybird_0.1.1_3fc81dd6.elf
 Size: 1149856
 SHA256: 3fc81dd6af1e47f27d5c82cdbbb41d4668bd0368105d9919ad1ca685f4aa0b97
+Depiction: A little flappy-style game for the GTA VI phone on a jailbroken PS5. Tap Cross (×) to flap through the gaps between the towers. Stay out of the water!
+Readme: apps/gullybird/README_5f910c47.md
 
 Package: hello
 Version: 0.1
@@ -73,9 +103,9 @@ Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
 Author: Nicks_Works
-Filename: apps/hello/hello_0.1_25a3a6b6.elf
+Filename: apps/hello/hello_0.1_fff7b077.elf
 Size: 262024
-SHA256: 25a3a6b6f9eaa475f6bb108c5de4942e8a250a422fd2b9c3cf6d59b975093853
+SHA256: fff7b07778c08c67305126cf76557104b958db933581792b3d90be79552ebb91
 
 Package: mvfg
 Version: 0.1
@@ -87,25 +117,33 @@ Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_40e3baae.elf
+Filename: apps/mvfg/mvfg_0.1_77600b1f.elf
 Size: 444048
-SHA256: 40e3baae883c5c281857dbbeff16b621baba4fad2f6d80f7d8137fa428b233ea
+SHA256: 77600b1fee0f28a68f0487e765ce18090755c799e2b2a8c2f24a6f188130159f
 
 Package: pedswap
 Version: 0.1.4
 Date: 2026-12-12
 Name: PedSwitcher
 Description: Copy another ped's look onto Jason or Lucia
-Changes: 1401 peds in the list instead of 500, and copying a look works again
+Changes: - The list has 1401 peds now instead of 500!
+ - Fixed copying a ped's look saying it couldn't confirm the new ped
+ - Become a ped and walk changes are off for now, since the game could save with the wrong character. Before updating, switch back to Jason or Lucia and reset your look with the old version
 Author: Nicks_Works
 Icon: apps/pedswap/icon_ced51f150ef8.bc7
 IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
 Filename: apps/pedswap/pedswap_0.1.4_fc5e490c.elf
 Size: 530800
 SHA256: fc5e490c25b959bfa9a1b2e0f271c9b7ca313ee04888f989de7bf16f9a8baec5
+Depiction: Use FruitBasket on the GTA VI phone to copy another ped's clothes, body, head or height onto Jason or Lucia.
+ .
+ Become a ped and walk changes are off for now, since the game could save with the wrong character. The pictures above show an earlier version.
+ .
+ Before updating, use the old app to switch back to Jason or Lucia and reset your look. 0.1.4 can't undo a swap from an older version.
+Readme: apps/pedswap/README_7d66f14a.md
 
 Package: phoned
-Version: 0.2.6
+Version: 0.2.7
 Date: 2026-12-12
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
@@ -113,16 +151,18 @@ Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.6_e09deec9.elf
-Size: 1304200
-SHA256: e09deec9edbfded51ecafd9fcba25c13ff5e2d36fd769af8eeeedd9170fc0e91
+Filename: apps/phoned/phoned_0.2.7_6bc4a4b3.elf
+Size: 1369736
+SHA256: 6bc4a4b329ddc632fabcd0c10d56f1b646b03a33a59be69f7df374b6cff0eecf
 
 Package: ps5_mvfg
 Version: test32
 Date: 2026-12-09
 Name: ps5-mvfg (fork) payload
 Description: Frame generation for GTA VI (MVFG). Starts with FruitBasket, before the game
-Changes: Base PS5 test build 32 (main V0.10 TEST 5Y + my PRs + #236 + #242 + #243, phone menu mirror)
+Changes: Frame generation for PPSA38500 01.002.001, built on the current Swordpdf/ps5-mvfg main (13e23e1, V0.10 TEST 5Y) with my open PRs (Swordpdf/ps5-mvfg#40, #148), Andrea17982's Swordpdf/ps5-mvfg#236, ziernaht's Swordpdf/ps5-mvfg#242 and #243, and the phone menu mirror for FruitBasket (coming soon) on top.
+ One file, send it once per boot. ps5-fg-auto.elf is the auto-launcher: send it once after jailbreaking (or autoload it) and frame generation arms at every game launch. If an older auto-launcher is running, this one replaces it. Don't run two ps5-fg builds at once (for example an older one installed as a FruitBasket boot app, coming soon): only one should be armed.
+ ...
 Kind: payload
 Start: boot
 Running: name auto-ps5-mvfg.elf; lock /data/ps5-fg/state/auto.pid
@@ -133,4 +173,10 @@ SHA256: dad02ea34f07f67d83b408a92347c2cbc343e19951962e4dfc98e25203707bf5
 Stop: kill
 Update: takeover
 Author: Sword_PDF & Nicks_Works
+Depiction: Frame generation injected into a PS5 game on a jailbroken PS5 Pro: 40 -> 120 fps with its own motion-vector frame generation (the game's motion vectors and depth, like FSR 3 / DLSS frame generation), and 30 -> 60 with Lossless Scaling's frame generation. Research code.
+ .
+ The 120 builds use the motion-vector generator by default, in SDR and HDR (before v0.5 SDR started on Lossless Scaling's LSFG unless /data/ps5-fg-mvfg existed). The in-game menu's Generator row switches live between MOTION, LSFG (/data/ps5-fg-lsfg), FSR3 (/data/ps5-fg-fsr3, AMD FidelityFX FSR 3.1 Optical Flow + Frame Interpolation — see docs/fsr3.md). (HYBRID, FSR3's frame with LSFG's HUD pixels, is gone: the exact UI masks keep the HUD of every generator; an old /data/ps5-fg-hybrid runs as FSR3.)
+ .
+ ...
+Readme: apps/ps5_mvfg/README_0a0d0f53.md
 
