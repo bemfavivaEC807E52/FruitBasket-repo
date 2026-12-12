@@ -55,15 +55,17 @@ SHA256: bcdf4157f48e7d28bf3204341b3d3b7a0af3411db442d2cf74c2385689510f05
 Author: Nicks_Works
 
 Package: gullybird
-Version: 0.1
+Version: 0.1.1
 Date: 2026-12-12
 Name: Gully Bird
 Description: Fly a gull through the gaps between beach towers. One button.
-Changes: First release
-Filename: apps/gullybird/gullybird_0.1_48e29f7d.elf
-Size: 1084288
-SHA256: 48e29f7df0afd0225d18fd29459f029d09fbe7c16e233a130e262979d74d0dc0
+Changes: Its own icon on the phone home screen (needs FruitBasket 0.2.5)
 Author: Nicks_Works
+Icon: apps/gullybird/icon_eb95016cd69a.bc7
+IconSHA256: eb95016cd69aaed431f2772ef036a89fe3022c504531e3d7a940b11c0fe24b41
+Filename: apps/gullybird/gullybird_0.1.1_3fc81dd6.elf
+Size: 1149856
+SHA256: 3fc81dd6af1e47f27d5c82cdbbb41d4668bd0368105d9919ad1ca685f4aa0b97
 
 Package: hello
 Version: 0.1
