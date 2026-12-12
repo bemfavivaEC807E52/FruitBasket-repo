@@ -1,3 +1,15 @@
+Package: digamma
+Version: 0.3.3
+Date: 2026-12-12
+Name: Digamma
+Description: Handheld and console cartridges on the iFruit phone. Requires FruitBasket 0.2.4 or later.
+Changes: Optional live audio source for FruityMusic
+Icon: apps/digamma/icon_8b8115c1f683.bc7
+IconSHA256: 8b8115c1f683d460d058b017bd7b6669bd743eeb0f69a8ae2fcacdbc58d1a744
+Filename: apps/digamma/digamma_0.3.3_e7a61242.elf
+Size: 6474808
+SHA256: e7a6124284ce81e31e9db6c5834c940c8b705929e583809aba89d01afb465d4d
+
 Package: fruitbasket
 Version: 0.2.4
 Date: 2026-12-12
