@@ -10,7 +10,8 @@ The default source for [FruitBasket](https://github.com/hadobedo/FruitBasket), t
 | `apps/<slug>/<slug>_<version>_<sha8>.elf` | the package: an app, a payload, or FruitBasket system (`phoned`) |
 | `apps/<slug>/icon.bc7` | its icon (optional) |
 
-Don't edit these by hand: `make repo` in FruitBasket and this repo's update workflow write them.
+Don't edit these by hand: `make repo` in FruitBasket and this repo's update workflow write them. The list of apps
+the workflow picks up is [`mirrors.json`](mirrors.json).
 
 ## Add your package here
 
@@ -18,7 +19,10 @@ Packages here must be free software: source public under an OSI-approved license
 
 1. Make the app with the [FruitBasket SDK](https://github.com/hadobedo/FruitBasket#publish-your-app).
 2. Run `make release` and attach just `build/install-<APP>.elf` to a GitHub release. Payloads attach their ELF.
-3. Open an issue or a PR here with the link to your repo, its license and the file's name.
+3. Open a PR here that adds one line for it to [`mirrors.json`](mirrors.json), like
+   `{"slug": "myapp", "github": "you/MyApp", "install": "install-myapp.elf", "author": "Your Name"}`.
+   `slug` is your app's slug, `author` is the name FruitBasket shows next to the version. Say in the PR where the
+   source and license are.
 
 Once it's listed, each new release should show up here within the hour.
 
@@ -29,7 +33,7 @@ single-instance check and say how to see it (`running`), so FruitBasket never se
 
 ```sh
 git clone https://github.com/hadobedo/FruitBasket && cd FruitBasket
-make repo REPO=../my-repo        # your apps (apps/<name>) and the mirrors in repo/mirrors.json
+make repo REPO=../my-repo        # your apps (apps/<name>), plus the mirrors in ../my-repo/mirrors.json if it has one
 ```
 
 Push `my-repo` to a public GitHub repo, then add its page, `https://github.com/<you>/<repo>`, to

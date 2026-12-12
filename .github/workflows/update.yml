@@ -1,5 +1,4 @@
-# Adds the latest GitHub release of each app in FruitBasket's repo/mirrors.json (FruityMusic, ps5-mvfg, ...) to this
-# repo: hourly, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
+# Adds the latest GitHub release of each app in mirrors.json (FruityMusic, ps5-mvfg, ...) to this repo: hourly, by hand, or when an app's release asks (repository_dispatch "release"). phoned and FruitBasket itself
 # come from `make repo` in FruitBasket, which keeps the rest.
 name: update
 on:
@@ -23,12 +22,11 @@ jobs:
           path: .fruitbasket
           sparse-checkout: |
             sdk/tools/repo.py
-            repo/mirrors.json
           sparse-checkout-cone-mode: false
       - name: Latest releases
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 .fruitbasket/sdk/tools/repo.py . --mirrors .fruitbasket/repo/mirrors.json
+        run: python3 .fruitbasket/sdk/tools/repo.py . --mirrors mirrors.json
       - name: Publish
         run: |
           git add -A -- Packages Release apps
