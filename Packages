@@ -38,6 +38,16 @@ Filename: apps/fruityfish_radio/fruityfish_radio_0.2.3_bcdf4157.elf
 Size: 963224
 SHA256: bcdf4157f48e7d28bf3204341b3d3b7a0af3411db442d2cf74c2385689510f05
 
+Package: gullybird
+Version: 0.1
+Date: 2026-12-12
+Name: Gully Bird
+Description: Fly a gull through the gaps between beach towers. One button.
+Changes: First release
+Filename: apps/gullybird/gullybird_0.1_48e29f7d.elf
+Size: 1084288
+SHA256: 48e29f7df0afd0225d18fd29459f029d09fbe7c16e233a130e262979d74d0dc0
+
 Package: hello
 Version: 0.1
 Date: 2026-12-09
