@@ -12,16 +12,16 @@ SHA256: e7a6124284ce81e31e9db6c5834c940c8b705929e583809aba89d01afb465d4d
 Author: Bentley734
 
 Package: fruitbasket
-Version: 0.2.5
+Version: 0.2.6
 Date: 2026-12-12
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.5_0edacfd3.elf
+Filename: apps/fruitbasket/fruitbasket_0.2.6_2f382ecc.elf
 Size: 890672
-SHA256: 0edacfd33b665ccc0facb7bc49d7eaf345960edbd2f82598da201fa93f9e0aa8
+SHA256: 2f382ecc83ce0e23f14e74309fe5f16ebcc176d7b1665a6db2b199655ab33514
 
 Package: fruityfish
 Version: 0.2.3
@@ -73,9 +73,9 @@ Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
 Author: Nicks_Works
-Filename: apps/hello/hello_0.1_9f8f52ce.elf
+Filename: apps/hello/hello_0.1_25a3a6b6.elf
 Size: 262024
-SHA256: 9f8f52cef3ba7e55392bcea8781a34b36742c09f408e3c4cf5cef7a4f8bffe69
+SHA256: 25a3a6b6f9eaa475f6bb108c5de4942e8a250a422fd2b9c3cf6d59b975093853
 
 Package: mvfg
 Version: 0.1
@@ -87,9 +87,9 @@ Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_270df118.elf
+Filename: apps/mvfg/mvfg_0.1_40e3baae.elf
 Size: 444048
-SHA256: 270df118106f3f5f98974cc7d545a3d40a2e75d40dc78ded42f12d17f77b586f
+SHA256: 40e3baae883c5c281857dbbeff16b621baba4fad2f6d80f7d8137fa428b233ea
 
 Package: pedswap
 Version: 0.1.4
@@ -105,7 +105,7 @@ Size: 530800
 SHA256: fc5e490c25b959bfa9a1b2e0f271c9b7ca313ee04888f989de7bf16f9a8baec5
 
 Package: phoned
-Version: 0.2.5
+Version: 0.2.6
 Date: 2026-12-12
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
@@ -113,9 +113,9 @@ Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.5_97389418.elf
+Filename: apps/phoned/phoned_0.2.6_e09deec9.elf
 Size: 1304200
-SHA256: 973894185292610d4a73d3f991821a61da14fe349631b03531212e4fa1701b55
+SHA256: e09deec9edbfded51ecafd9fcba25c13ff5e2d36fd769af8eeeedd9170fc0e91
 
 Package: ps5_mvfg
 Version: test32
