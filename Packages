@@ -92,17 +92,17 @@ Size: 444048
 SHA256: 270df118106f3f5f98974cc7d545a3d40a2e75d40dc78ded42f12d17f77b586f
 
 Package: pedswap
-Version: 0.1.3
+Version: 0.1.4
 Date: 2026-12-12
 Name: PedSwitcher
-Description: Play as another ped, or wear their look and stay yourself
-Changes: Its own icon on the phone home screen (needs FruitBasket 0.2.5)
+Description: Copy another ped's look onto Jason or Lucia
+Changes: 1401 peds in the list instead of 500, and copying a look works again
 Author: Nicks_Works
 Icon: apps/pedswap/icon_ced51f150ef8.bc7
 IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
-Filename: apps/pedswap/pedswap_0.1.3_1e31566e.elf
-Size: 549744
-SHA256: 1e31566e847351fa24a18ed1edea647261aad520bd7db9a454d5ff7bf1debe88
+Filename: apps/pedswap/pedswap_0.1.4_fc5e490c.elf
+Size: 530800
+SHA256: fc5e490c25b959bfa9a1b2e0f271c9b7ca313ee04888f989de7bf16f9a8baec5
 
 Package: phoned
 Version: 0.2.5
