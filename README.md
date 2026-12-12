@@ -6,9 +6,10 @@ The default source for [FruitBasket](https://github.com/hadobedo/FruitBasket), t
 | file | what |
 | --- | --- |
 | `Release` | the source's name |
-| `Packages` | one stanza per package: name, version, description, depends, file, size, SHA256 |
+| `Packages` | one stanza per package: name, version, description, what's new, depends, file, size, SHA256 |
 | `apps/<slug>/<slug>_<version>_<sha8>.elf` | the package: an app, a payload, or FruitBasket system (`phoned`) |
 | `apps/<slug>/icon.bc7` | its icon (optional) |
+| `apps/<slug>/README_<sha8>.md` | its README page: a cleaned-up copy of its README (optional) |
 
 Don't edit these by hand: `make repo` in FruitBasket and this repo's update workflow write them. The list of apps
 the workflow picks up is [`mirrors.json`](mirrors.json).
@@ -20,11 +21,12 @@ Packages here must be free software: source public under an OSI-approved license
 1. Make the app with the [FruitBasket SDK](https://github.com/hadobedo/FruitBasket#publish-your-app).
 2. Run `make release` and attach just `build/install-<APP>.elf` to a GitHub release. Payloads attach their ELF.
 3. Open a PR here that adds one line for it to [`mirrors.json`](mirrors.json), like
-   `{"slug": "myapp", "github": "you/MyApp", "install": "install-myapp.elf", "author": "Your Name"}`.
-   `slug` is your app's slug, `author` is the name FruitBasket shows next to the version. Say in the PR where the
-   source and license are.
+   `{"slug": "myapp", "github": "you/MyApp", "install": "install-myapp.elf"}`.
+   `slug` is your app's slug. Say in the PR where the source and license are.
 
-Once it's listed, each new release should show up here within the hour.
+Once it's listed, each new release should show up here within the hour. The app's page in FruitBasket fills itself
+in: its description from the start of your README, What's New from your release notes, and a README page. See
+[the store docs](https://github.com/hadobedo/FruitBasket/blob/main/docs/store.md) for what comes from where.
 
 Payloads without a phone app work the same way: started at boot, with the game or at install. Give yours a
 single-instance check and say how to see it (`running`), so FruitBasket never sends it twice.
