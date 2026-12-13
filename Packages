@@ -83,19 +83,19 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
-Version: 0.1.1
-Date: 2026-12-12
+Version: 0.1.2
+Date: 2026-12-13
 Name: Gully Bird
 Description: Fly a gull through the gaps between beach towers. One button.
-Changes: - Gully Bird has its own icon on the phone home screen now (needs FruitBasket 0.2.5)
+Depiction: A little flappy-style game for the GTA VI phone on a jailbroken PS5. Tap Cross (×) to flap through the gaps between the towers. Stay out of the water!
+Changes: - Gully Bird has sounds! Hear your flaps, points and crashes on your TV and controller (needs FruitBasket 0.2.8)
 Author: Nicks_Works
 Icon: apps/gullybird/icon_eb95016cd69a.bc7
 IconSHA256: eb95016cd69aaed431f2772ef036a89fe3022c504531e3d7a940b11c0fe24b41
-Filename: apps/gullybird/gullybird_0.1.1_3fc81dd6.elf
-Size: 1149856
-SHA256: 3fc81dd6af1e47f27d5c82cdbbb41d4668bd0368105d9919ad1ca685f4aa0b97
-Depiction: A little flappy-style game for the GTA VI phone on a jailbroken PS5. Tap Cross (×) to flap through the gaps between the towers. Stay out of the water!
-Readme: apps/gullybird/README_5f910c47.md
+Filename: apps/gullybird/gullybird_0.1.2_31ad1e8a.elf
+Size: 1756896
+SHA256: 31ad1e8adefec0721f10571cd9a0675710447dc2a3bcd96254cef417dda0edc0
+Readme: apps/gullybird/README_6794fb6d.md
 
 Package: hello
 Version: 0.1

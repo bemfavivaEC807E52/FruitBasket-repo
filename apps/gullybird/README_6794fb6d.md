@@ -15,4 +15,6 @@ Needs the PS5 payload SDK and Python 3 with NumPy and Pillow.
 
 The installer is in release/install-gullybird.elf.
 
+The sounds need FFmpeg to build. On the console they need FruitBasket 0.2.8 or later.
+
 GPL-3.0
