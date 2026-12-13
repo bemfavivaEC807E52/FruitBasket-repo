@@ -124,25 +124,23 @@ Size: 444504
 SHA256: 5b43c3aafb70208ed9db0142ae342612c19c5598f46b3f42084a254a39f5b54b
 
 Package: pedswap
-Version: 0.1.4
-Date: 2026-12-12
+Version: 0.1.5
+Date: 2026-12-13
 Name: PedSwitcher
 Description: Copy another ped's look onto Jason or Lucia
-Changes: - The list has 1401 peds now instead of 500!
- - Fixed copying a ped's look saying it couldn't confirm the new ped
- - Become a ped and walk changes are off for now, since the game could save with the wrong character. Before updating, switch back to Jason or Lucia and reset your look with the old version
+Depiction: Use FruitBasket on the GTA VI phone to copy another ped's clothes, body, head or height onto Jason or Lucia.
+ .
+ Become a ped is off for now, since the game could save with the wrong character. The pictures above show an earlier version.
+ .
+ Before updating, use the old app to switch back to Jason or Lucia and reset your look. 0.1.4 and later can't undo a swap from an older version.
+Changes: - Their walk is back! Copy how someone walks from Change my look. Back to my own look puts your walk back too
 Author: Nicks_Works
 Icon: apps/pedswap/icon_ced51f150ef8.bc7
 IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
-Filename: apps/pedswap/pedswap_0.1.4_fc5e490c.elf
-Size: 530800
-SHA256: fc5e490c25b959bfa9a1b2e0f271c9b7ca313ee04888f989de7bf16f9a8baec5
-Depiction: Use FruitBasket on the GTA VI phone to copy another ped's clothes, body, head or height onto Jason or Lucia.
- .
- Become a ped and walk changes are off for now, since the game could save with the wrong character. The pictures above show an earlier version.
- .
- Before updating, use the old app to switch back to Jason or Lucia and reset your look. 0.1.4 can't undo a swap from an older version.
-Readme: apps/pedswap/README_7d66f14a.md
+Filename: apps/pedswap/pedswap_0.1.5_d84b19bc.elf
+Size: 530904
+SHA256: d84b19bc71f96b60aca0b614660d763df779ca11c236fc166cedf5e50f7a4332
+Readme: apps/pedswap/README_392f1598.md
 
 Package: phoned
 Version: 0.2.8
