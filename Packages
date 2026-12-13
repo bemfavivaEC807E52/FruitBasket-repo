@@ -32,18 +32,10 @@ SHA256: e3780be477472cc9eda9fd28fefae73a403df2bf77484373d26c844ffd4e69b3
 Readme: apps/fruitbasket/README_b1a7cce6.md
 
 Package: fruityfish
-Version: 0.2.3
-Date: 2026-12-12
+Version: 0.2.4
+Date: 2026-12-13
 Name: FruityMusic
-Description: Your music on the radio: Jellyfin, Plex, files on the console or a USB drive
-Changes: - Works with FruitBasket 0.2.3, which fixes saves failing to load. Update FruitBasket too: the station icons need it
-Icon: apps/fruityfish/icon_e355f1725a9f.bc7
-IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
-Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.3_6f993d33.elf
-Size: 1233056
-SHA256: 6f993d33982f6fe201185991d71a71d901bebb0060a2859e2394628b7ef16f09
-Author: Nicks_Works
+Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
  .
  - Control the radio from the in-game phone (along with a home screen widget!)
@@ -53,33 +45,43 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
+Changes: - The TV and controller volume and the controller delay moved to FruitBasket's App audio page! One place for FruityMusic and every app with sound. Needs FruitBasket 0.2.8
+ - Your music keeps playing when apps like Gully Bird play sounds
+Author: Nicks_Works
+Icon: apps/fruityfish/icon_e355f1725a9f.bc7
+IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
+Depends: fruityfish_radio
+Filename: apps/fruityfish/fruityfish_0.2.4_6128e136.elf
+Size: 1217296
+SHA256: 6128e1362de2130e03790d8930ed976a19f3cf6323e335d268c3a5c99bb6899a
 Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
-Version: 0.2.3
-Date: 2026-12-12
+Version: 0.2.4
+Date: 2026-12-13
 Name: FruityMusic radio
-Description: Plays your Jellyfin, Plex or local music on the GTA VI radio
-Changes: - Works with FruitBasket 0.2.3, which fixes saves failing to load. Update FruitBasket too: the station icons need it
+Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
+Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
+ .
+ - Control the radio from the in-game phone (along with a home screen widget!)
+ - Plays the radio on your TV, the DualSense speaker, or both!
+ - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
+ - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
+ - Controller delay for Bluetooth compensation etc.
+ - Separate volume control & output settings for on foot and in vehicles
+ - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
+Changes: - The TV and controller volume and the controller delay moved to FruitBasket's App audio page! One place for FruityMusic and every app with sound. Needs FruitBasket 0.2.8
+ - Your music keeps playing when apps like Gully Bird play sounds
+Author: Nicks_Works
 Kind: payload
 Start: game
 Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.3_bcdf4157.elf
-Size: 963224
-SHA256: bcdf4157f48e7d28bf3204341b3d3b7a0af3411db442d2cf74c2385689510f05
-Author: Nicks_Works
-Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
- .
- - Control the radio from the in-game phone (along with a home screen widget!)
- - Plays the radio on your TV, the DualSense speaker, or both!
- - Connect your Jellyfin and/or Plex servers, and add local music over FTP/USB! (more remote sources soon)
- - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
- - Controller delay for Bluetooth compensation etc.
- - Separate volume control & output settings for on foot and in vehicles
- - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.4_fc1e25c8.elf
+Size: 963296
+SHA256: fc1e25c845460f6db104ed0f683b27fb15ef8d6458f2c2326d64207ec90f181e
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
