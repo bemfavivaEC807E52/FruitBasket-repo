@@ -1,19 +1,28 @@
 Package: digamma
-Version: 0.3.4
-Date: 2026-12-13
+Version: 0.4.9
+Date: 2026-12-14
 Name: Digamma
 Description: Game Boy, GBA, NES, SNES and Genesis games on the iFruit phone
-Depiction: Digamma runs Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo, and Genesis cartridges on the GTA VI phone. It uses the live picture and DualSense APIs in official FruitBasket 0.2.5 or later.
-Changes: - Added a simple Ϝ glyph for Digamma’s home and store icons.
- - The home icon stays in place after leaving gameplay on FruitBasket 0.2.5 or newer.
- - Shortened Digamma’s description in the store list.
+Depiction: Download the PS5 installer · Full ZIP with manual files and demos · Updated compat17 HD host · Windows version
+ .
+ Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. The same app works with FruitBasket compat17, compat17 HD and upstream FruitBasket 0.2.9. It reads /data/fruitbasket/phoned/version once at startup and loads one phone interface. The same ROMs, battery saves, manual states and Quick Resume work across all three. Simulated phone tests passed. Console rendering, speed and audio still need a hardware check.
+ .
+ Cartridge library · Settings · Atomic Purple · Rayquaza SP
+ ·  ·  ·
+ .
+ FruitBasket SDK previews of compat17 HD using demo data.
+Changes: Digamma installer · Updated compat17 HD host · Manual app files and demos
+ Use both downloads for matching HD wallpapers. The updated compat17 HD host gives Digamma a separate slot for the same eight backgrounds used on upstream FruitBasket. Open Settings → Menu style and press Left / Right. The style’s colors appear while its wallpaper loads. Older HD and original compat17 hosts retain simplified native backgrounds.
+ - An opaque layer shields the system and cartridge lists from gameplay textures to prevent oversized placeholder glyphs. The updated HD layout uses 462 widgets, down from 1,099.
+ - The regular and SP controller layouts now exclude each other during play. The app hides incomplete tile sets and keeps the existing seam coverage at 384 × 384 for panels and 256 × 456 for SP.
+ ...
 Author: Bentley734
-Icon: apps/digamma/icon_34b5aacbedaf.bc7
-IconSHA256: 34b5aacbedaff8cf4293f7f858aa1173baba4cf098d20dcfe23f832b1de5b5f4
-Filename: apps/digamma/digamma_0.3.4_c60a0e95.elf
-Size: 6540368
-SHA256: c60a0e950d3a1bc615b43b7d5a8a3e6192bb8068eda43132eef409a23e5bd9cd
-Readme: apps/digamma/README_b77165ae.md
+Icon: apps/digamma/icon_38f44b89593a.bc7
+IconSHA256: 38f44b89593a0b315d5e8ad71f364f8a0e3bb7973df27344c02aea59e7108036
+Filename: apps/digamma/digamma_0.4.9_0540fe28.elf
+Size: 10821472
+SHA256: 0540fe28be0641f688d77fb7a5ada64ca17a83b711aaf8fec8a4445e09a4d424
+Readme: apps/digamma/README_44c5934f.md
 
 Package: fruitbasket
 Version: 0.2.9
