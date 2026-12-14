@@ -16,7 +16,7 @@ SHA256: c60a0e950d3a1bc615b43b7d5a8a3e6192bb8068eda43132eef409a23e5bd9cd
 Readme: apps/digamma/README_b77165ae.md
 
 Package: fruitbasket
-Version: 0.2.8
+Version: 0.2.9
 Date: 2026-12-13
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
@@ -26,9 +26,9 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.8_60f51f21.elf
-Size: 1006536
-SHA256: 60f51f21020d3c96971b6166d52cf31ab8078f3c324b6e3b5b0165b4438b3139
+Filename: apps/fruitbasket/fruitbasket_0.2.9_bc2a29f8.elf
+Size: 1027088
+SHA256: bc2a29f8ea81b5eccf2f9ecaf32f67f49e73e19eee77207735f582b2df97d445
 Readme: apps/fruitbasket/README_b1a7cce6.md
 
 Package: fruityfish
@@ -105,9 +105,9 @@ Date: 2026-12-09
 Name: Hello World
 Description: The smallest FruitBasket app: text, buttons and a bar
 Author: Nicks_Works
-Filename: apps/hello/hello_0.1_dff20eae.elf
-Size: 262472
-SHA256: dff20eae835da0d55ce63242b08897f7da53a4fde1e6c9b1d1c5d3621cb7c441
+Filename: apps/hello/hello_0.1_b3e16e2b.elf
+Size: 283320
+SHA256: b3e16e2b702609fe2f979eaa0246388d0ed04bcef58d1edd7896723e667d3bd5
 
 Package: mvfg
 Version: 0.1
@@ -119,9 +119,9 @@ Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_5b43c3aa.elf
-Size: 444504
-SHA256: 5b43c3aafb70208ed9db0142ae342612c19c5598f46b3f42084a254a39f5b54b
+Filename: apps/mvfg/mvfg_0.1_bc932af4.elf
+Size: 481584
+SHA256: bc932af41a9f03db8fee1bb49122aa3dbfed6ab07c8f9fa5c8ccda436fe311f8
 
 Package: pedswap
 Version: 0.1.5
@@ -143,7 +143,7 @@ SHA256: d84b19bc71f96b60aca0b614660d763df779ca11c236fc166cedf5e50f7a4332
 Readme: apps/pedswap/README_392f1598.md
 
 Package: phoned
-Version: 0.2.8
+Version: 0.2.9
 Date: 2026-12-13
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
@@ -151,9 +151,9 @@ Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.8_8b4d4eed.elf
-Size: 1714144
-SHA256: 8b4d4eed7b8535c44f395e791f8504df898902bfb718d9c6ca715f744b7352eb
+Filename: apps/phoned/phoned_0.2.9_643ee6e3.elf
+Size: 1982288
+SHA256: 643ee6e3183906a0cc30fa8c6373ecb6d9035e5d23ff2c186aab168e569603a3
 
 Package: ps5_mvfg
 Version: test32
