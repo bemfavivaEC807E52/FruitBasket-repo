@@ -32,8 +32,8 @@ SHA256: bc2a29f8ea81b5eccf2f9ecaf32f67f49e73e19eee77207735f582b2df97d445
 Readme: apps/fruitbasket/README_b1a7cce6.md
 
 Package: fruityfish
-Version: 0.2.4
-Date: 2026-12-13
+Version: 0.2.5
+Date: 2026-12-14
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -45,20 +45,19 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - The TV and controller volume and the controller delay moved to FruitBasket's App audio page! One place for FruityMusic and every app with sound. Needs FruitBasket 0.2.8
- - Your music keeps playing when apps like Gully Bird play sounds
+Changes: - Should get along better with other mods that change the same part of the game as the radio. Works best with FruitBasket 0.2.9
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.4_6128e136.elf
-Size: 1217296
-SHA256: 6128e1362de2130e03790d8930ed976a19f3cf6323e335d268c3a5c99bb6899a
+Filename: apps/fruityfish/fruityfish_0.2.5_a5cf2acd.elf
+Size: 1236144
+SHA256: a5cf2acdc8c16e28fef4da1aee6192c6a687b1f7878a0bfc1dafd1810e649187
 Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
-Version: 0.2.4
-Date: 2026-12-13
+Version: 0.2.5
+Date: 2026-12-14
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -70,8 +69,7 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - The TV and controller volume and the controller delay moved to FruitBasket's App audio page! One place for FruityMusic and every app with sound. Needs FruitBasket 0.2.8
- - Your music keeps playing when apps like Gully Bird play sounds
+Changes: - Should get along better with other mods that change the same part of the game as the radio. Works best with FruitBasket 0.2.9
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -79,9 +77,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.4_fc1e25c8.elf
-Size: 963296
-SHA256: fc1e25c845460f6db104ed0f683b27fb15ef8d6458f2c2326d64207ec90f181e
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.5_0585fdf2.elf
+Size: 963512
+SHA256: 0585fdf227144e02ec417e139de38a3436c270237221506136b40f1b26e51e7a
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
