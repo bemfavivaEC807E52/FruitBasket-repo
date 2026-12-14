@@ -124,8 +124,8 @@ Size: 481584
 SHA256: bc932af41a9f03db8fee1bb49122aa3dbfed6ab07c8f9fa5c8ccda436fe311f8
 
 Package: pedswap
-Version: 0.1.5
-Date: 2026-12-13
+Version: 0.1.6
+Date: 2026-12-14
 Name: PedSwitcher
 Description: Copy another ped's look onto Jason or Lucia
 Depiction: Use FruitBasket on the GTA VI phone to copy another ped's clothes, body, head or height onto Jason or Lucia.
@@ -133,14 +133,16 @@ Depiction: Use FruitBasket on the GTA VI phone to copy another ped's clothes, bo
  Become a ped is off for now, since the game could save with the wrong character. The pictures above show an earlier version.
  .
  Before updating, use the old app to switch back to Jason or Lucia and reset your look. 0.1.4 and later can't undo a swap from an older version.
-Changes: - Their walk is back! Copy how someone walks from Change my look. Back to my own look puts your walk back too
+Changes: - Needs FruitBasket 0.2.9, update FruitBasket too
+ - Changing your look, height or walk should be much quicker, and you no longer see the ped pop up in front of you while it copies them
+ - Says when you already walk like them
 Author: Nicks_Works
 Icon: apps/pedswap/icon_ced51f150ef8.bc7
 IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
-Filename: apps/pedswap/pedswap_0.1.5_d84b19bc.elf
-Size: 530904
-SHA256: d84b19bc71f96b60aca0b614660d763df779ca11c236fc166cedf5e50f7a4332
-Readme: apps/pedswap/README_392f1598.md
+Filename: apps/pedswap/pedswap_0.1.6_4aa83284.elf
+Size: 552248
+SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
+Readme: apps/pedswap/README_dcc005a8.md
 
 Package: phoned
 Version: 0.2.9

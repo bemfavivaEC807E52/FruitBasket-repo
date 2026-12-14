@@ -8,7 +8,7 @@ Before updating, use the old app to switch back to Jason or Lucia and reset your
 
 ## Requirements
 
-- FruitBasket 0.2.5 or newer
+- FruitBasket 0.2.9 or newer
 - GTA VI PPSA38500, version 01.002.001 (other versions are refused for now)
 
 ## Install
@@ -26,7 +26,7 @@ Use Back to my own look before switching characters. Missions can change your lo
 
 ## Build
 
-Needs the PS5 payload SDK and a FruitBasket checkout at v0.2.5.
+Needs the PS5 payload SDK and a FruitBasket checkout at v0.2.9.
 
 ## License
 
