@@ -1,31 +1,28 @@
 Package: digamma
-Version: 0.4.12
-Date: 2026-12-15
+Version: 0.4.17
+Date: 2026-12-16
 Name: Digamma
 Description: Game Boy, GBA, NES, SNES and Genesis games on the iFruit phone
-Depiction: Download the PS5 installer · Full ZIP with manual files and demos · Official FruitBasket v0.2.9 · Windows version
+Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.2.9 for app audio, Options as Start, HD skins and all eight menu styles. This build targets the official host only.
  .
- Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.2.9 for app audio, Options as Start, HD skins and all eight menu styles. No custom FruitBasket build is required. The same installer still works on compat17 and compat17 HD.
+ Quick Resume puts your last cartridge at the top of the library. Choose a controller skin, save a state or hold L1 for the controls. The eight menu themes have matching launch screens and optional home icons.
  .
  Phone launch · Quick Resume · Game selection · Settings · Hold L1 for controls
  ·  ·  ·  ·
  .
- Desktop previews rendered with the FruitBasket SDK and original demo cartridges.
-Changes: Download the PS5 installer · Full ZIP with manual files and six demos · Upgrade instructions
- - One-second splash. Open Digamma from the phone to see the PC launch artwork. The library opens automatically. Going back from Settings or a cartridge skips the splash.
- - Quick Resume comes first. If you have a recent game, the library highlights it above the system list. Press Cross to continue. Otherwise, the first selection is Game Boy.
- Phone launch · Cartridge library
- ·
- Desktop previews rendered with the FruitBasket SDK and an original demo cartridge.
- Official FruitBasket v0.2.9 and wallpaper-capable compat17 HD show the splash. Original compat17 and earlier HD hosts open the library directly. All four layouts get the Quick Resume change.
- ...
+ The first image shows the eight source designs. The remaining previews use the FruitBasket SDK and original demo cartridges.
+Changes: - Choose Match theme or pin one of eight home icons in Settings → App icon. The phone uses the saved choice at the next full FruitBasket startup. The splash follows the menu theme.
+ - The library puts Quick Resume first and shows a game count for each system. Settings now previews the controller skin.
+ - Switching from an SP skin keeps the D-pad and buttons aligned below the game.
+ Use FruitBasket 0.2.9 on PS5. Back up your saves and states before upgrading. Installation, FTP instructions and previews
+ Thanks to hadobedo for FruitBasket and the audio and controller work in Digamma PR #2.
 Author: Bentley734
-Icon: apps/digamma/icon_38f44b89593a.bc7
-IconSHA256: 38f44b89593a0b315d5e8ad71f364f8a0e3bb7973df27344c02aea59e7108036
-Filename: apps/digamma/digamma_0.4.12_a1443e37.elf
-Size: 10853632
-SHA256: a1443e37f0a0786771e94de6c027d6d681ae60aee0303fadcb9c587de3d66e4a
-Readme: apps/digamma/README_00cd2243.md
+Icon: apps/digamma/icon_385c76dac718.bc7
+IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
+Filename: apps/digamma/digamma_0.4.17_39364cbf.elf
+Size: 10778176
+SHA256: 39364cbf840800d8050aa123f38da0c099f468a94e38c749f9cd84627f94f4a6
+Readme: apps/digamma/README_bd8fb026.md
 
 Package: fruitbasket
 Version: 0.2.9
