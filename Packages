@@ -92,19 +92,20 @@ SHA256: 0585fdf227144e02ec417e139de38a3436c270237221506136b40f1b26e51e7a
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
-Version: 0.1.2
-Date: 2026-12-13
+Version: 0.1.3
+Date: 2026-12-16
 Name: Gully Bird
 Description: Fly a gull through the gaps between beach towers. One button.
 Depiction: A little flappy-style game for the GTA VI phone on a jailbroken PS5. Tap Cross (×) to flap through the gaps between the towers. Stay out of the water!
-Changes: - Gully Bird has sounds! Hear your flaps, points and crashes on your TV and controller (needs FruitBasket 0.2.8)
+Changes: - With FruitBasket 0.3.0, Gully Bird frees up an app slot two seconds after you back out. Open it again from Installed → Gully Bird → Start
+ - Just putting your phone away? Gully Bird stays open
 Author: Nicks_Works
 Icon: apps/gullybird/icon_eb95016cd69a.bc7
 IconSHA256: eb95016cd69aaed431f2772ef036a89fe3022c504531e3d7a940b11c0fe24b41
-Filename: apps/gullybird/gullybird_0.1.2_31ad1e8a.elf
-Size: 1756896
-SHA256: 31ad1e8adefec0721f10571cd9a0675710447dc2a3bcd96254cef417dda0edc0
-Readme: apps/gullybird/README_6794fb6d.md
+Filename: apps/gullybird/gullybird_0.1.3_24a8a1ac.elf
+Size: 1795384
+SHA256: 24a8a1ac492e294664f2dcbe7d5b69edbaab0170660a3b2de0610bf0bc0aebba
+Readme: apps/gullybird/README_2d58273a.md
 
 Package: hello
 Version: 0.1
