@@ -108,14 +108,19 @@ SHA256: 24a8a1ac492e294664f2dcbe7d5b69edbaab0170660a3b2de0610bf0bc0aebba
 Readme: apps/gullybird/README_2d58273a.md
 
 Package: hello
-Version: 0.1
-Date: 2026-12-09
+Version: 0.2.0
+Date: 2026-12-15
 Name: Hello World
-Description: The smallest FruitBasket app: text, buttons and a bar
+Description: One tap counter shared by C and React Native
+Depiction: Select Tap me on the Native tab. Press R1 to switch to React Native. The count should stay the same. Press Reset, then L1 to check the Native tab. Both tabs share one app slot.
+ .
+ Cross activates the selected button. Right does nothing on the React Native tab. Circle returns to Native, then leaves the app. The count lasts until the app stops.
+Changes: Switch between Native and React Native with L1 and R1. Both tabs share the same count and Reset button.
 Author: Nicks_Works
-Filename: apps/hello/hello_0.1_b3e16e2b.elf
-Size: 283320
-SHA256: b3e16e2b702609fe2f979eaa0246388d0ed04bcef58d1edd7896723e667d3bd5
+Filename: apps/hello/hello_0.2.0_22767bc8.elf
+Size: 10185864
+SHA256: 22767bc8d5ee0c1e323e53511342b68e65979037f9cd04d5bfbd86a8484b1e5a
+Readme: apps/hello/README_588cde82.md
 
 Package: mvfg
 Version: 0.1.1
