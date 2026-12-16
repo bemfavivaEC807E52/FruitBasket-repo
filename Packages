@@ -159,7 +159,7 @@ IconSHA256: ced51f150ef86ab6efe249d656a75bdef8c7488e786211df4e1cf7038cf4e1d3
 Filename: apps/pedswap/pedswap_0.1.6_4aa83284.elf
 Size: 552248
 SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
-Readme: apps/pedswap/README_dcc005a8.md
+Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
 Version: 0.3.1
