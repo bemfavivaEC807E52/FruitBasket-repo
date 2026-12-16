@@ -20,7 +20,8 @@ Using LeonidaLoader? If GTA VI won't start again after you close it, that comes 
 - FruityMusic: play Jellyfin, Plex or local music on the in-game radio.
 - PedSwitcher: copy another ped's look onto Jason or Lucia.
 - Gully Bird: flap a gull through the towers with Cross.
-- Hello World: SDK example.
+- T3 Code lets you chat, review pull requests and check usage from the phone.
+- Hello World shares a counter between C and React Native.
 
 My apps are in FruitBasket-repo. Want your app or menu in it? PLEASE open a PR!!! To add other repos, put their URLs in /data/fruitbasket/sources.txt, one per line.
 
@@ -30,6 +31,7 @@ Start with the FruitBasket SDK.
 
 - Build your first app in C. Try Starter on your PC with make test APP=starter. You only need Make, Python 3 with NumPy and Pillow, and a C compiler.
 - Build a React Native app with RN Notes. You’ll need a separate toolchain.
+- Use both in one app. Hello World shares a tap counter between C and React Native. Build it with HYBRID=1 on this branch.
 
 For the full build, install the PS5 payload SDK and NASM too. Run make release for FruitBasket and the bundled installers. See the store to host your own repo.
 
