@@ -10,6 +10,8 @@ Install, update and remove apps and payloads from the phone. Needs a jailbroken 
 
 Browse apps in the Apps tab. Updates, FruitBasket's own included, show up in Installed.
 
+You can install more than 8 apps! Up to 8 run at once, including FruitBasket. If an app says Waiting, go to Installed, pick a running app and press Stop. Its icon disappears but its settings stay. To bring it back, pick it in Installed and press Start.
+
 Using LeonidaLoader? If GTA VI won't start again after you close it, that comes from LeonidaLoader and ps5debug, not FruitBasket. Restarting the console clears it.
 
 ## Apps
@@ -24,9 +26,12 @@ My apps are in FruitBasket-repo. Want your app or menu in it? PLEASE open a PR!!
 
 ## Make your own apps
 
-Needs the PS5 payload SDK, python3 (numpy, Pillow) and nasm.
+Start with the FruitBasket SDK.
 
-Start with docs/apps.md and apps/hello. Also: pages and tabs, payload menus, the store, internals.
+- Build your first app in C. Try Starter on your PC with make test APP=starter. You only need Make, Python 3 with NumPy and Pillow, and a C compiler.
+- Build a React Native app with RN Notes. You’ll need a separate toolchain.
+
+For the full build, install the PS5 payload SDK and NASM too. Run make release for FruitBasket and the bundled installers. See the store to host your own repo.
 
 ## Publish your app
 
@@ -40,6 +45,7 @@ That's it: the store page's description comes from your README, What's New from 
 - Sword_PDF for ps5-mvfg
 - Bentley734 for fixes (#1, #2, #4), live pages with DualSense input (#9), and Digamma in the store plus the idea for keeping Circle in apps (#11), and the LeonidaLoader fix (#10)
 - Simple Icons (CC0), PS5 payload SDK
+- The SDK uses React Native, Hermes, Yoga and Mbed TLS
 - Made by Nick's Works (me!)
 
 GPL-3.0 (LICENSE).

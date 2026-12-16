@@ -25,8 +25,8 @@ SHA256: 39364cbf840800d8050aa123f38da0c099f468a94e38c749f9cd84627f94f4a6
 Readme: apps/digamma/README_bd8fb026.md
 
 Package: fruitbasket
-Version: 0.2.9
-Date: 2026-12-13
+Version: 0.3.0
+Date: 2026-12-15
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
@@ -35,10 +35,10 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.2.9_bc2a29f8.elf
-Size: 1027088
-SHA256: bc2a29f8ea81b5eccf2f9ecaf32f67f49e73e19eee77207735f582b2df97d445
-Readme: apps/fruitbasket/README_b1a7cce6.md
+Filename: apps/fruitbasket/fruitbasket_0.3.0_809c485b.elf
+Size: 1079048
+SHA256: 809c485be778a603e95320dfb3f4388e7536e2c2a400203eaa43e07314d991ab
+Readme: apps/fruitbasket/README_079fe61d.md
 
 Package: fruityfish
 Version: 0.2.5
@@ -117,18 +117,18 @@ Size: 283320
 SHA256: b3e16e2b702609fe2f979eaa0246388d0ed04bcef58d1edd7896723e667d3bd5
 
 Package: mvfg
-Version: 0.1
-Date: 2026-12-09
+Version: 0.1.1
+Date: 2026-12-15
 Name: ps5-mvfg (fork)
 Description: ps5-mvfg's frame generation menu on the phone
-Changes: First release
+Changes: Closes when you leave it, so it no longer takes up an app slot (needs FruitBasket 0.3.0). Open it again from Installed > Start. Frame generation keeps running either way
 Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1_bc932af4.elf
-Size: 481584
-SHA256: bc932af41a9f03db8fee1bb49122aa3dbfed6ab07c8f9fa5c8ccda436fe311f8
+Filename: apps/mvfg/mvfg_0.1.1_809bd5ba.elf
+Size: 483808
+SHA256: 809bd5baed3062d5f3a048cbe7604d85bd1c83f3767cfd48c82c7049bb88bb70
 
 Package: pedswap
 Version: 0.1.6
@@ -152,17 +152,17 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_dcc005a8.md
 
 Package: phoned
-Version: 0.2.9
-Date: 2026-12-13
+Version: 0.3.0
+Date: 2026-12-15
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.2.9_643ee6e3.elf
-Size: 1982288
-SHA256: 643ee6e3183906a0cc30fa8c6373ecb6d9035e5d23ff2c186aab168e569603a3
+Filename: apps/phoned/phoned_0.3.0_836aea35.elf
+Size: 2066688
+SHA256: 836aea357326ceefc6431b46edb8aee9cd3a25bb1cb5d73d67f3503d452af0e9
 
 Package: ps5_mvfg
 Version: test32
