@@ -41,8 +41,8 @@ SHA256: 809c485be778a603e95320dfb3f4388e7536e2c2a400203eaa43e07314d991ab
 Readme: apps/fruitbasket/README_079fe61d.md
 
 Package: fruityfish
-Version: 0.2.5
-Date: 2026-12-14
+Version: 0.2.6
+Date: 2026-12-16
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -54,19 +54,19 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Should get along better with other mods that change the same part of the game as the radio. Works best with FruitBasket 0.2.9
+Changes: - Now Playing and the home screen card show the song's album art again! They used to show The Vault's picture no matter what played. Songs without art show the plain radio picture
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.5_a5cf2acd.elf
-Size: 1236144
-SHA256: a5cf2acdc8c16e28fef4da1aee6192c6a687b1f7878a0bfc1dafd1810e649187
+Filename: apps/fruityfish/fruityfish_0.2.6_2d2bdd02.elf
+Size: 1301792
+SHA256: 2d2bdd02525d59dd309a87608596dc959e8159095a9a5430ea47304d29d7b1de
 Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
-Version: 0.2.5
-Date: 2026-12-14
+Version: 0.2.6
+Date: 2026-12-16
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -78,7 +78,7 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Should get along better with other mods that change the same part of the game as the radio. Works best with FruitBasket 0.2.9
+Changes: - Now Playing and the home screen card show the song's album art again! They used to show The Vault's picture no matter what played. Songs without art show the plain radio picture
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -86,9 +86,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.5_0585fdf2.elf
-Size: 963512
-SHA256: 0585fdf227144e02ec417e139de38a3436c270237221506136b40f1b26e51e7a
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.6_0a1be634.elf
+Size: 963648
+SHA256: 0a1be63484331f23433f35565a63ff62c3b438b2308be7de3bac872f24daed07
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
