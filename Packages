@@ -41,7 +41,7 @@ SHA256: 809c485be778a603e95320dfb3f4388e7536e2c2a400203eaa43e07314d991ab
 Readme: apps/fruitbasket/README_079fe61d.md
 
 Package: fruityfish
-Version: 0.2.6
+Version: 0.2.7
 Date: 2026-12-16
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -54,18 +54,18 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the song's album art again! They used to show The Vault's picture no matter what played. Songs without art show the plain radio picture
+Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.6_2d2bdd02.elf
+Filename: apps/fruityfish/fruityfish_0.2.7_1f67fc0a.elf
 Size: 1301792
-SHA256: 2d2bdd02525d59dd309a87608596dc959e8159095a9a5430ea47304d29d7b1de
+SHA256: 1f67fc0a5df371f7a3efb5f09e863bb36e1e399789176404129ee4ade75042b2
 Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
-Version: 0.2.6
+Version: 0.2.7
 Date: 2026-12-16
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -78,7 +78,7 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the song's album art again! They used to show The Vault's picture no matter what played. Songs without art show the plain radio picture
+Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -86,9 +86,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.6_0a1be634.elf
-Size: 963648
-SHA256: 0a1be63484331f23433f35565a63ff62c3b438b2308be7de3bac872f24daed07
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.7_e8376e6d.elf
+Size: 963640
+SHA256: e8376e6df4647bfe7d68ce4cb5caabe8366a51a63a7d96ace5123f2c6376acfd
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
