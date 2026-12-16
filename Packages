@@ -1,9 +1,9 @@
 Package: digamma
-Version: 0.4.17
+Version: 0.4.18
 Date: 2026-12-16
 Name: Digamma
 Description: Game Boy, GBA, NES, SNES and Genesis games on the iFruit phone
-Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.2.9 for app audio, Options as Start, HD skins and all eight menu styles. This build targets the official host only.
+Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis cartridges on the iFruit phone. Use official FruitBasket v0.3.0 for app audio, Options as Start, HD skins and all eight menu styles. This build targets the official host only.
  .
  Quick Resume puts your last cartridge at the top of the library. Choose a controller skin, save a state or hold L1 for the controls. The eight menu themes have matching launch screens and optional home icons.
  .
@@ -11,18 +11,20 @@ Depiction: Play Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo 
  ·  ·  ·  ·
  .
  The first image shows the eight source designs. The remaining previews use the FruitBasket SDK and original demo cartridges.
-Changes: - Choose Match theme or pin one of eight home icons in Settings → App icon. The phone uses the saved choice at the next full FruitBasket startup. The splash follows the menu theme.
- - The library puts Quick Resume first and shows a game count for each system. Settings now previews the controller skin.
- - Switching from an SP skin keeps the D-pad and buttons aligned below the game.
- Use FruitBasket 0.2.9 on PS5. Back up your saves and states before upgrading. Installation, FTP instructions and previews
- Thanks to hadobedo for FruitBasket and the audio and controller work in Digamma PR #2.
+Changes: Smoother game audio for the original PS5 Digamma. This update brings over the playback changes from Digamma RN v0.1.3.
+ - A small audio buffer and retries help music stay steady through brief stalls.
+ - Quick Resume can save between frames just before a routine battery save.
+ - FruitBasket 0.3.0 can confirm that skin artwork is visible, so the app can skip repeat transfers.
+ Close GTA VI, back up your saves and run install-digamma.elf. Keep your existing Digamma folder. RN stays separate. Setup and FTP instructions
+ Desktop tests passed with GBA playback and simulated timing gaps. This build still needs a PS5 gameplay check.
+ Thanks to hadobedo for FruitBasket and the original audio and controls work.
 Author: Bentley734
 Icon: apps/digamma/icon_385c76dac718.bc7
 IconSHA256: 385c76dac71833a92c78ab178432d15d5aef37729fd1d4632aebcec4b3cc74e0
-Filename: apps/digamma/digamma_0.4.17_39364cbf.elf
-Size: 10778176
-SHA256: 39364cbf840800d8050aa123f38da0c099f468a94e38c749f9cd84627f94f4a6
-Readme: apps/digamma/README_bd8fb026.md
+Filename: apps/digamma/digamma_0.4.18_9ead7c81.elf
+Size: 10762584
+SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
+Readme: apps/digamma/README_b0483859.md
 
 Package: fruitbasket
 Version: 0.3.0
@@ -41,7 +43,7 @@ SHA256: 809c485be778a603e95320dfb3f4388e7536e2c2a400203eaa43e07314d991ab
 Readme: apps/fruitbasket/README_079fe61d.md
 
 Package: fruityfish
-Version: 0.2.7
+Version: 0.2.8
 Date: 2026-12-16
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -54,18 +56,19 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
+Changes: - The Radio tab now shows the song and artist under the station you’re listening to
+ - Fixed Now Playing and the home screen widget showing your paused music instead of the in-game radio when switching stations. For the widget artwork fix, update FruitBasket to 0.3.1
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.2.7_1f67fc0a.elf
-Size: 1301792
-SHA256: 1f67fc0a5df371f7a3efb5f09e863bb36e1e399789176404129ee4ade75042b2
+Filename: apps/fruityfish/fruityfish_0.2.8_dfd97753.elf
+Size: 1321456
+SHA256: dfd9775373904242d5c97d7d6c53f91a16b1267afff62980fc6d38a12e117ab2
 Readme: apps/fruityfish/README_2da783ea.md
 
 Package: fruityfish_radio
-Version: 0.2.7
+Version: 0.2.8
 Date: 2026-12-16
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -78,7 +81,8 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic gets its own station on the radio wheel for your custom music (shows your album art & metadata)
-Changes: - Now Playing and the home screen card show the game station's picture while you're tuned to one, even with the radio wheel open, and the right one when you switch stations. Album art shows only on FruityMusic
+Changes: - The Radio tab now shows the song and artist under the station you’re listening to
+ - Fixed Now Playing and the home screen widget showing your paused music instead of the in-game radio when switching stations. For the widget artwork fix, update FruitBasket to 0.3.1
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -86,9 +90,9 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.2.7_e8376e6d.elf
+Filename: apps/fruityfish_radio/fruityfish_radio_0.2.8_2a065b76.elf
 Size: 963640
-SHA256: e8376e6df4647bfe7d68ce4cb5caabe8366a51a63a7d96ace5123f2c6376acfd
+SHA256: 2a065b76d1b2c3f6630b1d07614c91edc435aa7e00d63b9868ac0714a303403d
 Readme: apps/fruityfish_radio/README_2da783ea.md
 
 Package: gullybird
