@@ -27,7 +27,7 @@ SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
 Readme: apps/digamma/README_b0483859.md
 
 Package: fruitbasket
-Version: 0.3.2
+Version: 0.3.3
 Date: 2026-12-17
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
@@ -37,10 +37,10 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.3.2_101e2fa6.elf
+Filename: apps/fruitbasket/fruitbasket_0.3.3_8d83e1d5.elf
 Size: 1061840
-SHA256: 101e2fa60dd6bc5d12cb4bb86806123da2d8d59c03cdd86fa15028bb3b890acf
-Readme: apps/fruitbasket/README_26daeb97.md
+SHA256: 8d83e1d583efc55134388360a47b3711fb396311687903e331e8e152102aaa66
+Readme: apps/fruitbasket/README_614c43f8.md
 
 Package: fruityfish
 Version: 0.4.0
@@ -144,9 +144,9 @@ Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1.1_ff111735.elf
+Filename: apps/mvfg/mvfg_0.1.1_e701fd5c.elf
 Size: 482960
-SHA256: ff1117350e7331a0ef5150c08e487abf9120be32eda5f054f5f74ed3e676e05b
+SHA256: e701fd5c9d05d914494e82c1aed095f7a8da7a5cb20b9f04bdb6a9363a5e776a
 
 Package: pedswap
 Version: 0.1.6
@@ -170,7 +170,7 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.2
+Version: 0.3.3
 Date: 2026-12-17
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
@@ -178,9 +178,9 @@ Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.2_de714951.elf
+Filename: apps/phoned/phoned_0.3.3_b2b09483.elf
 Size: 2033432
-SHA256: de714951d8ef5257094575a22f04eaa1b3ff7a4acf034268021b18283f89e2e5
+SHA256: b2b094837661146626bcdc5db62e9156e9e725f20bfa33d92c2ce223e35be37c
 
 Package: ps5_mvfg
 Version: test32

@@ -46,6 +46,7 @@ That's it: the store page's description comes from your README, What's New from 
 - saurik's Cydia, the inspiration
 - Sword_PDF for ps5-mvfg
 - Bentley734 for fixes (#1, #2, #4), live pages with DualSense input (#9), and Digamma in the store plus the idea for keeping Circle in apps (#11), and the LeonidaLoader fix (#10)
+- rigid94 for the save-load crash fix (#14) and the home icon hang fix (#13)
 - Simple Icons (CC0), PS5 payload SDK
 - The SDK uses React Native, Hermes, Yoga and Mbed TLS
 - Made by Nick's Works (me!)
