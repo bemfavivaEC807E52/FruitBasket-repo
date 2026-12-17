@@ -27,8 +27,8 @@ SHA256: 9ead7c81a33737f7b55ef7d83fa2b4bebd7efc75b04e601c1208e9b2e223514a
 Readme: apps/digamma/README_b0483859.md
 
 Package: fruitbasket
-Version: 0.3.1
-Date: 2026-12-16
+Version: 0.3.2
+Date: 2026-12-17
 Name: FruitBasket
 Description: Get apps for the GTA VI phone
 Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on your in-game phone.
@@ -37,9 +37,9 @@ Depiction: A package manager for the iFruit phone in GTA VI. Think Cydia, but on
 Author: Nicks_Works
 Icon: apps/fruitbasket/icon_f41801919531.bc7
 IconSHA256: f4180191953190540fc40113470b43b38b6c9405aa5c411b3a2a1965b5e47505
-Filename: apps/fruitbasket/fruitbasket_0.3.1_a69f533d.elf
-Size: 1079048
-SHA256: a69f533d263ce35054a170993c5dd5373bd468e92e7c4865f7fbb3b78a8506ea
+Filename: apps/fruitbasket/fruitbasket_0.3.2_101e2fa6.elf
+Size: 1061840
+SHA256: 101e2fa60dd6bc5d12cb4bb86806123da2d8d59c03cdd86fa15028bb3b890acf
 Readme: apps/fruitbasket/README_26daeb97.md
 
 Package: fruityfish
@@ -59,7 +59,13 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
 Changes: - FruityMusic now has its own spot on the radio wheel! It no longer takes over The Vault. Open the in-game phone once after starting GTA VI and give it about a minute
  - Other stations keep their song titles and artists when you switch away from FruityMusic
  - Your music should pick up where you left off after an update or a game restart
+ - Your controller now rumbles to the bass of your music, on by default
+ - Your music now dips under dialogue
+ - Riding as a passenger works. Before, the on-foot radio played on top of the car's
+ - No more on-foot music while you sit in a car with its radio off
+ - Jellyfin songs no longer start over when they're reopened part-way
  - MP3s without a length tag now show their duration
+ - Needs FruitBasket 0.3.1. Update both FruityMusic and FruityMusic radio
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
@@ -86,7 +92,13 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
 Changes: - FruityMusic now has its own spot on the radio wheel! It no longer takes over The Vault. Open the in-game phone once after starting GTA VI and give it about a minute
  - Other stations keep their song titles and artists when you switch away from FruityMusic
  - Your music should pick up where you left off after an update or a game restart
+ - Your controller now rumbles to the bass of your music, on by default
+ - Your music now dips under dialogue
+ - Riding as a passenger works. Before, the on-foot radio played on top of the car's
+ - No more on-foot music while you sit in a car with its radio off
+ - Jellyfin songs no longer start over when they're reopened part-way
  - MP3s without a length tag now show their duration
+ - Needs FruitBasket 0.3.1. Update both FruityMusic and FruityMusic radio
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -140,9 +152,9 @@ Author: Nicks_Works
 Icon: apps/mvfg/icon_7646ea7d1072.bc7
 IconSHA256: 7646ea7d1072cd08bfbd1a929f161dd15cf68f4e7f3556361194a234a9ee767f
 Depends: ps5_mvfg
-Filename: apps/mvfg/mvfg_0.1.1_809bd5ba.elf
-Size: 483808
-SHA256: 809bd5baed3062d5f3a048cbe7604d85bd1c83f3767cfd48c82c7049bb88bb70
+Filename: apps/mvfg/mvfg_0.1.1_ff111735.elf
+Size: 482960
+SHA256: ff1117350e7331a0ef5150c08e487abf9120be32eda5f054f5f74ed3e676e05b
 
 Package: pedswap
 Version: 0.1.6
@@ -166,17 +178,17 @@ SHA256: 4aa83284597bfba04cbbe6ef79eae769f85e6fa3c5520c40b51825c1a4cd65a1
 Readme: apps/pedswap/README_cb9b3369.md
 
 Package: phoned
-Version: 0.3.1
-Date: 2026-12-16
+Version: 0.3.2
+Date: 2026-12-17
 Name: FruitBasket system
 Description: Runs FruitBasket and your phone apps in the game. Updates while the game runs
 Author: Nicks_Works
 Kind: host
 Restart: required
 Homepage: https://github.com/hadobedo/FruitBasket
-Filename: apps/phoned/phoned_0.3.1_fa2929eb.elf
-Size: 2066792
-SHA256: fa2929ebde0c0bdd1842981ed7bc1a37548bb3b05aaac518364584b22f1b5b65
+Filename: apps/phoned/phoned_0.3.2_de714951.elf
+Size: 2033432
+SHA256: de714951d8ef5257094575a22f04eaa1b3ff7a4acf034268021b18283f89e2e5
 
 Package: ps5_mvfg
 Version: test32
