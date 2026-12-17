@@ -43,7 +43,7 @@ SHA256: 8d83e1d583efc55134388360a47b3711fb396311687903e331e8e152102aaa66
 Readme: apps/fruitbasket/README_614c43f8.md
 
 Package: fruityfish
-Version: 0.4.0
+Version: 0.4.1
 Date: 2026-12-17
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
@@ -56,23 +56,19 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - HD Haptics! It replaces the bass rumble from 0.3.0 and is off by default. Turn it on in Settings (20% to 100%) and your DualSense should rumble along with the bass and kicks of the radio, your music and GTA VI's stations, on top of the game's own haptics. Other music in the world doesn't count. Turn on Haptics only from vehicles to feel it only from a car's radio, fading as you walk away
- - With On foot set to Off, your music now keeps playing from the parked car when you get out, fading as you walk away
- - With FruitBasket 0.3.2, FruityMusic should join the radio wheel without you opening the phone
- - Picking a song that won't play now shows a note instead of quietly playing a different one
- - Your music stuttering or cutting out for a split second on the car radio
- ...
+Changes: - Fixed the game crashing when you load a save with FruityMusic's station on the radio wheel. Update both FruityMusic and FruityMusic radio, then restart the game (FruitBasket#14, thanks rigid94)
+ - Built on FruitBasket 0.3.3, which also fixes the phone's home screen icons sometimes getting stuck
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.4.0_c164180c.elf
+Filename: apps/fruityfish/fruityfish_0.4.1_880be6e5.elf
 Size: 1337920
-SHA256: c164180c506146ba652016e5ed668609cd3c8818fcbf0d7f466604b5012827dd
-Readme: apps/fruityfish/README_9fcb72e2.md
+SHA256: 880be6e50dd8533622bf0b3e7225e5586768c6953c97bc5295e38969a79e2288
+Readme: apps/fruityfish/README_1a19a568.md
 
 Package: fruityfish_radio
-Version: 0.3.1
+Version: 0.3.2
 Date: 2026-12-17
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
@@ -85,12 +81,8 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - HD Haptics! It replaces the bass rumble from 0.3.0 and is off by default. Turn it on in Settings (20% to 100%) and your DualSense should rumble along with the bass and kicks of the radio, your music and GTA VI's stations, on top of the game's own haptics. Other music in the world doesn't count. Turn on Haptics only from vehicles to feel it only from a car's radio, fading as you walk away
- - With On foot set to Off, your music now keeps playing from the parked car when you get out, fading as you walk away
- - With FruitBasket 0.3.2, FruityMusic should join the radio wheel without you opening the phone
- - Picking a song that won't play now shows a note instead of quietly playing a different one
- - Your music stuttering or cutting out for a split second on the car radio
- ...
+Changes: - Fixed the game crashing when you load a save with FruityMusic's station on the radio wheel. Update both FruityMusic and FruityMusic radio, then restart the game (FruitBasket#14, thanks rigid94)
+ - Built on FruitBasket 0.3.3, which also fixes the phone's home screen icons sometimes getting stuck
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -98,10 +90,10 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.3.1_feffd7c0.elf
+Filename: apps/fruityfish_radio/fruityfish_radio_0.3.2_e93fb1f8.elf
 Size: 1142600
-SHA256: feffd7c0528cff1adde80f02885e68d3589f46d902471f451ebcad0223ab73c4
-Readme: apps/fruityfish_radio/README_9fcb72e2.md
+SHA256: e93fb1f85309235d535f03707f8318980cf4b3d174ffbd12e71f688f374b0eb5
+Readme: apps/fruityfish_radio/README_1a19a568.md
 
 Package: gullybird
 Version: 0.1.3

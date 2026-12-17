@@ -31,6 +31,7 @@ Needs the PS5 payload SDK and Python 3 (numpy, Pillow).
 ## Credits
 
 - Based on mastersword64's GTA6-FM radio research, which is also where the USB drive idea comes from
+- rigid94 for the save-load crash fix (FruitBasket#14)
 - Made by Nick's Works (me!)
 
 Not affiliated with Jellyfin, Plex or Rockstar Games. GPL-3.0. src/third_party/ is public domain / MIT (stb_image, stb_vorbis, dr_mp3, dr_flac, dr_wav).
