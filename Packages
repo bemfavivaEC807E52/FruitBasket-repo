@@ -43,8 +43,8 @@ SHA256: 101e2fa60dd6bc5d12cb4bb86806123da2d8d59c03cdd86fa15028bb3b890acf
 Readme: apps/fruitbasket/README_26daeb97.md
 
 Package: fruityfish
-Version: 0.3.0
-Date: 2026-12-16
+Version: 0.4.0
+Date: 2026-12-17
 Name: FruityMusic
 Description: The music player Rockstar should've made... Radio control, on foot, DualSense, Jellyfin, Plex
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -56,28 +56,24 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - FruityMusic now has its own spot on the radio wheel! It no longer takes over The Vault. Open the in-game phone once after starting GTA VI and give it about a minute
- - Other stations keep their song titles and artists when you switch away from FruityMusic
- - Your music should pick up where you left off after an update or a game restart
- - Your controller now rumbles to the bass of your music, on by default
- - Your music now dips under dialogue
- - Riding as a passenger works. Before, the on-foot radio played on top of the car's
- - No more on-foot music while you sit in a car with its radio off
- - Jellyfin songs no longer start over when they're reopened part-way
- - MP3s without a length tag now show their duration
- - Needs FruitBasket 0.3.1. Update both FruityMusic and FruityMusic radio
+Changes: - HD Haptics! It replaces the bass rumble from 0.3.0 and is off by default. Turn it on in Settings (20% to 100%) and your DualSense should rumble along with the bass and kicks of the radio, your music and GTA VI's stations, on top of the game's own haptics. Other music in the world doesn't count. Turn on Haptics only from vehicles to feel it only from a car's radio, fading as you walk away
+ - With On foot set to Off, your music now keeps playing from the parked car when you get out, fading as you walk away
+ - With FruitBasket 0.3.2, FruityMusic should join the radio wheel without you opening the phone
+ - Picking a song that won't play now shows a note instead of quietly playing a different one
+ - Your music stuttering or cutting out for a split second on the car radio
+ ...
 Author: Nicks_Works
 Icon: apps/fruityfish/icon_e355f1725a9f.bc7
 IconSHA256: e355f1725a9f7402eef58a4850671b829c51b5516f7dae5d2870de676dc78d50
 Depends: fruityfish_radio
-Filename: apps/fruityfish/fruityfish_0.3.0_ca10c752.elf
-Size: 1321456
-SHA256: ca10c752b94a967de6759478fe4f6622bea9d911bc31ee72015eb25036420267
-Readme: apps/fruityfish/README_d6a78582.md
+Filename: apps/fruityfish/fruityfish_0.4.0_c164180c.elf
+Size: 1337920
+SHA256: c164180c506146ba652016e5ed668609cd3c8818fcbf0d7f466604b5012827dd
+Readme: apps/fruityfish/README_9fcb72e2.md
 
 Package: fruityfish_radio
-Version: 0.3.0
-Date: 2026-12-16
+Version: 0.3.1
+Date: 2026-12-17
 Name: FruityMusic radio
 Description: Radio on foot and on the DualSense, plus Jellyfin, Plex and local music
 Depiction: The music player Rockstar should've made... An app for FruitBasket, for GTA VI (jailbroken PS5).
@@ -89,16 +85,12 @@ Depiction: The music player Rockstar should've made... An app for FruitBasket, f
  - Controller delay for Bluetooth compensation etc.
  - Separate volume control & output settings for on foot and in vehicles
  - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
-Changes: - FruityMusic now has its own spot on the radio wheel! It no longer takes over The Vault. Open the in-game phone once after starting GTA VI and give it about a minute
- - Other stations keep their song titles and artists when you switch away from FruityMusic
- - Your music should pick up where you left off after an update or a game restart
- - Your controller now rumbles to the bass of your music, on by default
- - Your music now dips under dialogue
- - Riding as a passenger works. Before, the on-foot radio played on top of the car's
- - No more on-foot music while you sit in a car with its radio off
- - Jellyfin songs no longer start over when they're reopened part-way
- - MP3s without a length tag now show their duration
- - Needs FruitBasket 0.3.1. Update both FruityMusic and FruityMusic radio
+Changes: - HD Haptics! It replaces the bass rumble from 0.3.0 and is off by default. Turn it on in Settings (20% to 100%) and your DualSense should rumble along with the bass and kicks of the radio, your music and GTA VI's stations, on top of the game's own haptics. Other music in the world doesn't count. Turn on Haptics only from vehicles to feel it only from a car's radio, fading as you walk away
+ - With On foot set to Off, your music now keeps playing from the parked car when you get out, fading as you walk away
+ - With FruitBasket 0.3.2, FruityMusic should join the radio wheel without you opening the phone
+ - Picking a song that won't play now shows a note instead of quietly playing a different one
+ - Your music stuttering or cutting out for a split second on the car radio
+ ...
 Author: Nicks_Works
 Kind: payload
 Start: game
@@ -106,10 +98,10 @@ Stop: clean
 Running: udp 9118
 Update: live
 Homepage: https://github.com/hadobedo/FruityMusic
-Filename: apps/fruityfish_radio/fruityfish_radio_0.3.0_44abd884.elf
-Size: 1050488
-SHA256: 44abd8840ddbda1cbbad3fe34872b1e5a0053e8cfd1e4e597a93d18194650a4d
-Readme: apps/fruityfish_radio/README_d6a78582.md
+Filename: apps/fruityfish_radio/fruityfish_radio_0.3.1_feffd7c0.elf
+Size: 1142600
+SHA256: feffd7c0528cff1adde80f02885e68d3589f46d902471f451ebcad0223ab73c4
+Readme: apps/fruityfish_radio/README_9fcb72e2.md
 
 Package: gullybird
 Version: 0.1.3
