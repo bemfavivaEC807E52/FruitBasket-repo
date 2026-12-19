@@ -8,6 +8,7 @@ The music player Rockstar should've made... An app for FruitBasket, for GTA VI (
 - Radio on foot without the Headphones item (with a toggle to turn the headphone muffle on or off)
 - Controller delay for Bluetooth compensation etc.
 - Separate volume control & output settings for on foot and in vehicles
+- Internet radio: thousands of real stations from the Radio Browser directory, played on FruityMusic's own spot (Library > Internet radio), with favourites
 - FruityMusic has its own spot on the radio wheel with your album art, song title and artist. The Vault stays separate
 
 ## How to use
@@ -26,12 +27,14 @@ If you’re updating from 0.2.x, update both FruityMusic and FruityMusic radio i
 
 ## Build
 
-Needs the PS5 payload SDK and Python 3 (numpy, Pillow).
+Needs the PS5 payload SDK and Python 3 (numpy, Pillow), plus nasm for FFmpeg: the first build fetches FFmpeg and builds its sound decoders for the internet radio (tools/ffmpeg-libs.sh).
 
 ## Credits
 
 - Based on mastersword64's GTA6-FM radio research, which is also where the USB drive idea comes from
-- rigid94 for the save-load crash fix (FruitBasket#14)
+- rigid94 for internet radio and the car-radio crash fix (#1), and the save-load crash fix (FruitBasket#14)
 - Made by Nick's Works (me!)
 
 Not affiliated with Jellyfin, Plex or Rockstar Games. GPL-3.0. src/third_party/ is public domain / MIT (stb_image, stb_vorbis, dr_mp3, dr_flac, dr_wav).
+
+Internet radio: stations from Radio Browser (not affiliated). It links FFmpeg 7.1.1 (LGPL-2.1-or-later; built by tools/ffmpeg-libs.sh, sound decoders only) and BearSSL (MIT, vendor/bearssl/). The HTTPS client in src/inet/net/ comes from FruitChat (rigid94, GPL-3.0).
